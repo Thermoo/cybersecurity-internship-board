@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-05T07:03:14.904876+00:00",
+  "last_updated": "2026-12-05T16:58:18.126161+00:00",
   "internships": [
+    {
+      "company": "Okta",
+      "title": "APJ Senior Sales Strategy & Operations Manager",
+      "location": "Singapore",
+      "url": "https://www.okta.com/company/careers/opportunity/8433250?gh_jid=8433250",
+      "date_posted": "2026-12-05",
+      "date_scraped": "2026-12-05"
+    },
     {
       "company": "Microsoft",
       "title": "Cloud Solution Architect - Data Security",
@@ -110,14 +118,6 @@
       "title": "AP & Expenses Projects Analyst",
       "location": "Bengaluru, India",
       "url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
-      "date_posted": "2026-12-04",
-      "date_scraped": "2026-12-05"
-    },
-    {
-      "company": "Okta",
-      "title": "APJ Senior Sales Strategy & Operations Manager",
-      "location": "Singapore",
-      "url": "https://www.okta.com/company/careers/opportunity/8433250?gh_jid=8433250",
       "date_posted": "2026-12-04",
       "date_scraped": "2026-12-05"
     },
