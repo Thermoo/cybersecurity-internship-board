@@ -1,20 +1,12 @@
 {
-  "last_updated": "2026-12-18T14:51:36.769480+00:00",
+  "last_updated": "2026-12-18T20:27:29.320640+00:00",
   "internships": [
     {
-      "company": "CrowdStrike",
-      "title": "Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)",
-      "location": "USA - Sunnyvale, CA",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Engineer---Risk-Platform--Hybrid--Sunnyvale-_R29171",
-      "date_posted": "Posted Yesterday",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "CrowdStrike",
-      "title": "Specialist Sales, Cloud Security",
-      "location": "Japan - Tokyo",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Japan---Tokyo/Specialist-Sales-Manager--ASPM-Cloud_R29011",
-      "date_posted": "Posted 14 Days Ago",
+      "company": "Microsoft",
+      "title": "Sales Specialist - Security",
+      "location": "US",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557001650-sales-specialist-security-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
+      "date_posted": "2026-12-18",
       "date_scraped": "2026-12-18"
     },
     {
@@ -22,6 +14,46 @@
       "title": "Senior/ Principal Security Operations Engineer - Red Team",
       "location": "Cheltenham, England, GB",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557134640-senior-principal-security-operations-engineer-red-team-united-kingdom-gloucestershire-cheltenham?domain=microsoft.com",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Cloud Solution Architect - Security",
+      "location": "US",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557001463-cloud-solution-architect-security-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Enterprise Account Executive",
+      "location": "Tennessee Remote",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022189",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Federal Sales Manager - Civilian",
+      "location": "Washington D.C.",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458365",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Manager, Software Engineering in Test",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404661",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Principal, Product Strategy",
+      "location": "San Francisco, CA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8495217",
       "date_posted": "2026-12-18",
       "date_scraped": "2026-12-18"
     },
@@ -38,6 +70,30 @@
       "title": "Senior Customer Success Manager",
       "location": "Tokyo",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420184",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Product Designer - Enterprise Security",
+      "location": "Dublin; Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8311018",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
+      "location": "Arkansas Remote; Louisiana Remote; Oklahoma Remote; Texas Remote; US Remote West Coast",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Product Manager - Infrastructure (Security Initiatives and Growth Bets)",
+      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C.",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501519",
       "date_posted": "2026-12-18",
       "date_scraped": "2026-12-18"
     },
@@ -70,6 +126,14 @@
       "title": "Staff Software Engineer, Windows",
       "location": "Bengaluru",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346",
+      "date_posted": "2026-12-18",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Strategic Account Executive, Auth0",
+      "location": "Connecticut Remote; New Jersey Remote; New York, New York, United States; Pennsylvania Remote",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289887",
       "date_posted": "2026-12-18",
       "date_scraped": "2026-12-18"
     },
@@ -124,16 +188,8 @@
     {
       "company": "Microsoft",
       "title": "Security AI Harness Programs Lead",
-      "location": "Unknown",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136832-security-ai-harness-programs-lead-?domain=microsoft.com",
-      "date_posted": "2026-12-17",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Principal Security Researcher",
       "location": "US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054084-principal-security-researcher-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136832-security-ai-harness-programs-lead-?domain=microsoft.com",
       "date_posted": "2026-12-17",
       "date_scraped": "2026-12-18"
     },
@@ -195,25 +251,9 @@
     },
     {
       "company": "Okta",
-      "title": "Federal Sales Manager - Civilian",
-      "location": "Washington D.C.",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458365",
-      "date_posted": "2026-12-17",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
       "title": "Finance Manager, Products & Technology",
       "location": "San Francisco, California",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7982838",
-      "date_posted": "2026-12-17",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Global Paid Search Marketing Manager",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8099186",
       "date_posted": "2026-12-17",
       "date_scraped": "2026-12-18"
     },
@@ -254,14 +294,6 @@
       "title": "Principal People Business Partner",
       "location": "San Francisco, CA, United States",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465834",
-      "date_posted": "2026-12-17",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Principal, Product Strategy",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8495217",
       "date_posted": "2026-12-17",
       "date_scraped": "2026-12-18"
     },
@@ -348,6 +380,14 @@
     {
       "company": "Okta",
       "title": "Staff Software Engineer",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356549",
+      "date_posted": "2026-12-17",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
       "location": "Toronto, ON, Canada",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440095",
       "date_posted": "2026-12-17",
@@ -358,14 +398,6 @@
       "title": "Staff Software Engineer",
       "location": "Bengaluru",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450545",
-      "date_posted": "2026-12-17",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356549",
       "date_posted": "2026-12-17",
       "date_scraped": "2026-12-18"
     },
@@ -780,16 +812,16 @@
     {
       "company": "Okta",
       "title": "Senior Site Reliability Engineer",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
+      "location": "Dublin, Ireland",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
     {
       "company": "Okta",
       "title": "Senior Site Reliability Engineer",
-      "location": "Dublin, Ireland",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
@@ -812,16 +844,16 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer ",
-      "location": "Tel Aviv 1",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203628",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
     {
       "company": "Okta",
       "title": "Senior Software Engineer ",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027",
+      "location": "Tel Aviv 1",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203628",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
@@ -892,14 +924,6 @@
     {
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975",
-      "date_posted": "2026-12-15",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Site Reliability Engineer",
       "location": "Bellevue, WA, United States",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385706",
       "date_posted": "2026-12-15",
@@ -907,9 +931,9 @@
     },
     {
       "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022",
+      "title": "Staff Site Reliability Engineer",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
@@ -931,9 +955,9 @@
     },
     {
       "company": "Okta",
-      "title": "Staff UX Designer",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
+      "title": "Staff Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
@@ -948,16 +972,16 @@
     {
       "company": "Okta",
       "title": "Technical Enablement Business Partner",
-      "location": "Singapore Office",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397964",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401378",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
     {
       "company": "Okta",
       "title": "Technical Enablement Business Partner",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401378",
+      "location": "Singapore Office",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397964",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-18"
     },
@@ -1070,14 +1094,6 @@
       "title": "Commercial Account Executive",
       "location": "Sydney, New South Wales, Australia",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809",
-      "date_posted": "2026-12-14",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Corporate Account Executive",
-      "location": "Canada Remote",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463933",
       "date_posted": "2026-12-14",
       "date_scraped": "2026-12-18"
     },
@@ -1236,7 +1252,7 @@
     {
       "company": "Microsoft",
       "title": "Senior Security Incident Responder - CTJ - Poly",
-      "location": "Reston, VA, US; Redmond, WA, US; Jessup, MD, US",
+      "location": "Unknown",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557132080-senior-security-incident-responder-ctj-poly-united-states-virginia-reston?domain=microsoft.com",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
@@ -1413,7 +1429,7 @@
       "company": "Okta",
       "title": "Engineering Manager  ",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8378013",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -1421,7 +1437,7 @@
       "company": "Okta",
       "title": "Engineering Manager  ",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8378013",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -1451,14 +1467,6 @@
     },
     {
       "company": "Okta",
-      "title": "Enterprise Account Executive",
-      "location": "Tennessee",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022189",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
       "title": "Enterprise Account Executive, Auth0",
       "location": "Tokyo, Japan",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8269057",
@@ -1470,14 +1478,6 @@
       "title": "Enterprise Account Executive, Delhi",
       "location": "New Delhi, India",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248830",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Enterprise Regional Sales Manager",
-      "location": "New Jersey; New York, New York; Pennsylvania",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8346357",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -1779,14 +1779,6 @@
     },
     {
       "company": "Okta",
-      "title": "Principal Software Engineer - macOS",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007078",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
       "title": "Principal UI Software Engineer",
       "location": "Bengaluru, India",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229910",
@@ -1886,14 +1878,6 @@
       "title": "Senior Director, Global Partner Marketing",
       "location": "San Francisco, CA, United States",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220791",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Director, GTM Recruiting",
-      "location": "San Francisco, California",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8196226",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2003,14 +1987,6 @@
     },
     {
       "company": "Okta",
-      "title": "Senior Product Designer - Enterprise Security",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8311018",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
       "title": "Senior Product Manager - Auth0",
       "location": "Bellevue, Washington; Chicago, Illinois; New York, New York; Toronto, Ontario, Canada; Washington, DC",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8072515",
@@ -2083,9 +2059,9 @@
     },
     {
       "company": "Okta",
-      "title": "Senior SMB New Business Account Executive (West)",
-      "location": "Bellevue, WA, United States; California Remote; Colorado Remote; San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401259",
+      "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2099,25 +2075,17 @@
     },
     {
       "company": "Okta",
-      "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
+      "title": "Senior Software Engineer",
+      "location": "San Francisco, CA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
     {
       "company": "Okta",
       "title": "Senior Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432329",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2133,7 +2101,7 @@
       "company": "Okta",
       "title": "Senior Software Engineer",
       "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2148,32 +2116,16 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
     {
       "company": "Okta",
       "title": "Senior Software Engineer",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer, Acquisitions and Activation (Auth0)",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404658",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer, Actions  (Auth0)",
-      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8415766",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432329",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2182,6 +2134,14 @@
       "title": "Senior Software Engineer, Actions  (Auth0)",
       "location": "Toronto, ON, Canada",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139694",
+      "date_posted": "2026-12-11",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Software Engineer, Actions  (Auth0)",
+      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8415766",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2285,14 +2245,6 @@
       "company": "Okta",
       "title": "Senior Software Engineer in Test",
       "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer in Test",
-      "location": "Toronto, ON, Canada",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
@@ -2302,6 +2254,14 @@
       "title": "Senior Software Engineer in Test",
       "location": "Toronto, ON, Canada",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141",
+      "date_posted": "2026-12-11",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Software Engineer in Test",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2348,14 +2308,6 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer, OIG",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer, OIG",
       "location": "Bellevue, Washington",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243981",
       "date_posted": "2026-12-11",
@@ -2366,6 +2318,14 @@
       "title": "Senior Software Engineer, OIG",
       "location": "Toronto, Ontario, Canada",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443",
+      "date_posted": "2026-12-11",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Software Engineer, OIG",
+      "location": "San Francisco, CA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2724,16 +2684,8 @@
     {
       "company": "Okta",
       "title": "Staff Software Engineer",
-      "location": "Washington D.C.",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
+      "location": "Bellevue, WA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2748,6 +2700,14 @@
     {
       "company": "Okta",
       "title": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
+      "date_posted": "2026-12-11",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
       "location": "Bengaluru, India",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075",
       "date_posted": "2026-12-11",
@@ -2756,16 +2716,8 @@
     {
       "company": "Okta",
       "title": "Staff Software Engineer",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bellevue, WA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934",
+      "location": "San Francisco, CA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2773,7 +2725,7 @@
       "company": "Okta",
       "title": "Staff Software Engineer",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2788,8 +2740,16 @@
     {
       "company": "Okta",
       "title": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
+      "location": "Washington D.C.",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
+      "date_posted": "2026-12-11",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -2971,14 +2931,6 @@
     },
     {
       "company": "Okta",
-      "title": "Staff Technical Program Manager, Security",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431497",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
       "title": "Staff UX Researcher",
       "location": "Toronto, ON, Canada",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229326",
@@ -2996,14 +2948,6 @@
     {
       "company": "Okta",
       "title": "Strategic Account Executive",
-      "location": "Minnesota Remote",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289604",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Okta",
-      "title": "Strategic Account Executive",
       "location": "Texas Remote",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397952",
       "date_posted": "2026-12-11",
@@ -3011,9 +2955,9 @@
     },
     {
       "company": "Okta",
-      "title": "Strategic Account Executive ",
-      "location": "Sydney, Australia",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287817",
+      "title": "Strategic Account Executive",
+      "location": "Minnesota Remote",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289604",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -3027,9 +2971,9 @@
     },
     {
       "company": "Okta",
-      "title": "Strategic Account Executive, Auth0",
-      "location": "California Remote; San Francisco, CA, United States; Texas Remote",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331195",
+      "title": "Strategic Account Executive ",
+      "location": "Sydney, Australia",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287817",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -3038,6 +2982,14 @@
       "title": "Strategic Account Executive, Auth0",
       "location": "Texas",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289910",
+      "date_posted": "2026-12-11",
+      "date_scraped": "2026-12-18"
+    },
+    {
+      "company": "Okta",
+      "title": "Strategic Account Executive, Auth0",
+      "location": "California Remote; San Francisco, CA, United States; Texas Remote",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331195",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-18"
     },
@@ -3259,14 +3211,6 @@
     },
     {
       "company": "Microsoft",
-      "title": "Director, CELA Security Program Manager and Chief Security Officer",
-      "location": "Canberra, ACT, AU; Sydney, NSW, AU",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113328-director-cela-security-program-manager-and-chief-security-officer-australia-australian-capital-territory-canberra?domain=microsoft.com",
-      "date_posted": "2026-12-06",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
       "title": "Senior Security Researcher- Red Team",
       "location": "IL",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557048175-senior-security-researcher-red-team-israel-multiple-locations-multiple-locations?domain=microsoft.com",
@@ -3302,14 +3246,6 @@
       "title": "Security Assurance Specialist - CTJ - TS/SCI",
       "location": "Reston, VA, US",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557077605-security-assurance-specialist-ctj-ts-sci-united-states-virginia-reston?domain=microsoft.com",
-      "date_posted": "2026-12-04",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Senior Solution Area Specialists - Security",
-      "location": "US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557096695-senior-solution-area-specialists-security-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
       "date_posted": "2026-12-04",
       "date_scraped": "2026-12-18"
     },
@@ -3939,14 +3875,6 @@
     },
     {
       "company": "Microsoft",
-      "title": "Cloud Solution Architect - Security",
-      "location": "US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557001463-cloud-solution-architect-security-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
-      "date_posted": "2026-10-06",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
       "title": "Security Consultant Secops",
       "location": "Hyderabad, TS, IN; Noida, UP, IN; Bengaluru, KA, IN; Hyderabad, TS, IN; Noida, UP, IN; Bengaluru, KA, IN",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556942269-security-consultant-secops-india-telangana-hyderabad?domain=microsoft.com",
@@ -4006,14 +3934,6 @@
       "title": "Senior Security Engineer",
       "location": "IL; Herzliya, Tel Aviv District, IL",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556997829-senior-security-engineer-israel-multiple-locations-multiple-locations?domain=microsoft.com",
-      "date_posted": "2026-09-23",
-      "date_scraped": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Sales Specialist - Security",
-      "location": "US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557001650-sales-specialist-security-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
       "date_posted": "2026-09-23",
       "date_scraped": "2026-12-18"
     },
@@ -4083,6 +4003,10 @@
     }
   ],
   "failed_scrapers": [
+    {
+      "company": "CrowdStrike",
+      "error": "429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs"
+    },
     {
       "company": "Rapid7",
       "error": "429 Client Error: Too Many Requests for url: https://rapid7.wd5.myworkdayjobs.com/wday/cxs/rapid7/rapid7-Careers/jobs"
