@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-19T04:42:35.467480+00:00",
+  "last_updated": "2026-12-19T13:59:47.630617+00:00",
   "internships": [
+    {
+      "company": "Okta",
+      "title": "Senior Site Reliability Engineer (Auth0)",
+      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
+      "date_posted": "2026-12-19",
+      "date_scraped": "2026-12-19"
+    },
+    {
+      "company": "Okta",
+      "title": "Senior software engineer",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
+      "date_posted": "2026-12-19",
+      "date_scraped": "2026-12-19"
+    },
+    {
+      "company": "Okta",
+      "title": "Solutions Engineer, Auth0",
+      "location": "London, United Kingdom",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8446246",
+      "date_posted": "2026-12-19",
+      "date_scraped": "2026-12-19"
+    },
+    {
+      "company": "Okta",
+      "title": "Strategic Account Executive",
+      "location": "Florida Remote",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426",
+      "date_posted": "2026-12-19",
+      "date_scraped": "2026-12-19"
+    },
     {
       "company": "Microsoft",
       "title": "Senior Security Researcher",
@@ -506,14 +538,6 @@
       "date_scraped": "2026-12-19"
     },
     {
-      "company": "Okta",
-      "title": "Strategic Account Executive",
-      "location": "Florida Remote",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426",
-      "date_posted": "2026-12-17",
-      "date_scraped": "2026-12-19"
-    },
-    {
       "company": "Microsoft",
       "title": "Senior Security Software Engineer",
       "location": "US",
@@ -686,14 +710,6 @@
       "title": "Regional Sales Manager (Bay Area)",
       "location": "California Remote",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8398418",
-      "date_posted": "2026-12-16",
-      "date_scraped": "2026-12-19"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer - Advanced Threat Protection",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242443",
       "date_posted": "2026-12-16",
       "date_scraped": "2026-12-19"
     },
@@ -915,14 +931,6 @@
     },
     {
       "company": "Okta",
-      "title": "Senior Site Reliability Engineer (Auth0)",
-      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
-      "date_posted": "2026-12-15",
-      "date_scraped": "2026-12-19"
-    },
-    {
-      "company": "Okta",
       "title": "Senior Site Reliability Engineer - Kubernetes & AWS",
       "location": "Bengaluru",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8255907",
@@ -932,16 +940,16 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer ",
-      "location": "Tel Aviv 1",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203628",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-19"
     },
     {
       "company": "Okta",
       "title": "Senior Software Engineer ",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027",
+      "location": "Tel Aviv 1",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203628",
       "date_posted": "2026-12-15",
       "date_scraped": "2026-12-19"
     },
@@ -1110,14 +1118,6 @@
       "title": "Principal Security Operations Engineering Manager",
       "location": "Sunnyvale, CA, US",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557044766-principal-security-operations-engineering-manager-united-states-california-sunnyvale?domain=microsoft.com",
-      "date_posted": "2026-12-14",
-      "date_scraped": "2026-12-19"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Security Operations Engineer II, Detection and Response",
-      "location": "US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557070765-security-operations-engineer-ii-detection-and-response-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
       "date_posted": "2026-12-14",
       "date_scraped": "2026-12-19"
     },
@@ -2085,7 +2085,7 @@
       "company": "Okta",
       "title": "Senior Site Reliability Engineer",
       "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-19"
     },
@@ -2093,7 +2093,7 @@
       "company": "Okta",
       "title": "Senior Site Reliability Engineer",
       "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-19"
     },
@@ -2133,7 +2133,7 @@
       "company": "Okta",
       "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
       "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396722",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-19"
     },
@@ -2141,7 +2141,7 @@
       "company": "Okta",
       "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
       "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396722",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-19"
     },
@@ -2502,14 +2502,6 @@
       "title": "Solution Architect, Revenue Strategy Planning (Anaplan)",
       "location": "Chicago, Illinois, United States",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431564",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-19"
-    },
-    {
-      "company": "Okta",
-      "title": "Solutions Engineer, Auth0",
-      "location": "London, United Kingdom",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8446246",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-19"
     },
@@ -3211,22 +3203,6 @@
     },
     {
       "company": "Microsoft",
-      "title": "Senior Communications Manager, Microsoft Security",
-      "location": "Redmond, WA, US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557130961-senior-communications-manager-microsoft-security-united-states-washington-redmond?domain=microsoft.com",
-      "date_posted": "2026-12-08",
-      "date_scraped": "2026-12-19"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Senior Security Researcher",
-      "location": "US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114678-senior-security-researcher-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
-      "date_posted": "2026-12-08",
-      "date_scraped": "2026-12-19"
-    },
-    {
-      "company": "Microsoft",
       "title": "Director, Security Programs Strategy Lead",
       "location": "US",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557095928-director-security-programs-strategy-lead-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
@@ -3351,14 +3327,6 @@
       "location": "US",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557114480-senior-security-engineer-and-principal-security-engineer-automation--united-states-multiple-locations-multiple-locations?domain=microsoft.com",
       "date_posted": "2026-12-03",
-      "date_scraped": "2026-12-19"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Senior Security Engineer",
-      "location": "Sunnyvale, CA, US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557070145-senior-security-engineer-united-states-california-sunnyvale?domain=microsoft.com",
-      "date_posted": "2026-12-02",
       "date_scraped": "2026-12-19"
     },
     {
@@ -4033,7 +4001,7 @@
     },
     {
       "company": "Rapid7",
-      "error": "422 Client Error: Unprocessable Entity for url: https://rapid7.wd5.myworkdayjobs.com/wday/cxs/rapid7/rapid7-Careers/jobs"
+      "error": "429 Client Error: Too Many Requests for url: https://rapid7.wd5.myworkdayjobs.com/wday/cxs/rapid7/rapid7-Careers/jobs"
     },
     {
       "company": "SentinelOne",
