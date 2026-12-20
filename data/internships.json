@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T04:31:07.096053+00:00",
+  "last_updated": "2026-12-20T14:14:32.427033+00:00",
   "internships": [
     {
       "company": "Okta",
@@ -1123,14 +1123,6 @@
     },
     {
       "company": "Microsoft",
-      "title": "Digital Security Engineer",
-      "location": "US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136849-digital-security-engineer-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
-      "date_posted": "2026-12-14",
-      "date_scraped": "2026-12-20"
-    },
-    {
-      "company": "Microsoft",
       "title": "Senior Developer Architects - Microsoft Agentic Security",
       "location": "Redmond, WA, US; Mountain View, CA, US",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557113379-senior-developer-architects-microsoft-agentic-security-united-states-washington-redmond?domain=microsoft.com",
@@ -1326,22 +1318,6 @@
       "title": "Cloud Solution Architect - Security",
       "location": "US",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557114920-cloud-solution-architect-security-united-states-multiple-locations-multiple-locations?domain=microsoft.com",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-20"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Principal Architect - Threat Intelligence",
-      "location": "Redmond, WA, US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557131457-principal-architect-threat-intelligence-united-states-washington-redmond?domain=microsoft.com",
-      "date_posted": "2026-12-11",
-      "date_scraped": "2026-12-20"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Senior Applied Threat Intelligence Analyst",
-      "location": "Redmond, WA, US; Reston, VA, US",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557131458-senior-applied-threat-intelligence-analyst-united-states-washington-redmond?domain=microsoft.com",
       "date_posted": "2026-12-11",
       "date_scraped": "2026-12-20"
     },
@@ -3166,14 +3142,6 @@
       "title": "Principal Software Engineer - Browser Security & Memory Safety",
       "location": "Barcelona, CT, ES; ES",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557114491-principal-software-engineer-browser-security-memory-safety-spain-barcelona-barcelona?domain=microsoft.com",
-      "date_posted": "2026-12-09",
-      "date_scraped": "2026-12-20"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Principal Security Researcher",
-      "location": "Unknown",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113077-principal-security-researcher-united-states-washington-redmond?domain=microsoft.com",
       "date_posted": "2026-12-09",
       "date_scraped": "2026-12-20"
     },
