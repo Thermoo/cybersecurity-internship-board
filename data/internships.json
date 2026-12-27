@@ -1,28 +1,12 @@
 {
-  "last_updated": "2026-12-27T05:11:05.117285+00:00",
+  "last_updated": "2026-12-27T15:14:50.474895+00:00",
   "internships": [
-    {
-      "company": "CrowdStrike",
-      "title": "Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)",
-      "location": "USA - Sunnyvale, CA",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Engineer---Risk-Platform--Hybrid--Sunnyvale-_R29171",
-      "date_posted": "Posted 9 Days Ago",
-      "date_scraped": "2026-12-27"
-    },
-    {
-      "company": "CrowdStrike",
-      "title": "Specialist Sales, Cloud Security",
-      "location": "Japan - Tokyo",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Japan---Tokyo/Specialist-Sales-Manager--ASPM-Cloud_R29011",
-      "date_posted": "Posted 22 Days Ago",
-      "date_scraped": "2026-12-27"
-    },
     {
       "company": "CrowdStrike",
       "title": "Software Engineer, Product Security - Security Automation (Remote)",
       "location": "USA - Remote, MO",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-MO/Software-Engineer--Product-Security---Security-Automation--Remote-_R31004",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted 3 Days Ago",
       "date_scraped": "2026-12-27"
     },
     {
@@ -30,7 +14,7 @@
       "title": "Sr. Consultant, Identity, Threat Exposure Advisory (Remote)",
       "location": "USA - Remote",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Consultant--Identity--Threat-Exposure-Advisory--Remote-_R31505",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted 3 Days Ago",
       "date_scraped": "2026-12-27"
     },
     {
@@ -38,7 +22,7 @@
       "title": "Sr. Manager, Incident Response (Remote)",
       "location": "2 Locations",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Singapore---Remote/Sr-Manager--Incident-Response--Remote-_R31192",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted 3 Days Ago",
       "date_scraped": "2026-12-27"
     },
     {
@@ -46,7 +30,7 @@
       "title": "Senior Threat Emulation & Exposure Consultant",
       "location": "8 Locations",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Australia---Remote-NW/Technical-Advisory-Services-Senior-Consultant--Remote--AUS-_R31389",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted 3 Days Ago",
       "date_scraped": "2026-12-27"
     },
     {
@@ -54,7 +38,7 @@
       "title": "Senior Threat Emulation & Exposure Consultant",
       "location": "Singapore - Remote",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Singapore---Remote/Technical-Advisory-Services-Senior-Consultant--Remote--SGP-_R31388",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted 3 Days Ago",
       "date_scraped": "2026-12-27"
     },
     {
@@ -62,7 +46,23 @@
       "title": "Regional Sales Engineer, Identity (Hybrid, AUS)",
       "location": "2 Locations",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Australia---Sydney/Regional-Sales-Engineer--Identity--Hybrid--AUS-_R31518",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted 3 Days Ago",
+      "date_scraped": "2026-12-27"
+    },
+    {
+      "company": "CrowdStrike",
+      "title": "Specialist Sales, Cloud Security",
+      "location": "Japan - Tokyo",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Japan---Tokyo/Specialist-Sales-Manager--ASPM-Cloud_R29011",
+      "date_posted": "Posted 23 Days Ago",
+      "date_scraped": "2026-12-27"
+    },
+    {
+      "company": "CrowdStrike",
+      "title": "Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)",
+      "location": "USA - Sunnyvale, CA",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Engineer---Risk-Platform--Hybrid--Sunnyvale-_R29171",
+      "date_posted": "Posted 10 Days Ago",
       "date_scraped": "2026-12-27"
     },
     {
